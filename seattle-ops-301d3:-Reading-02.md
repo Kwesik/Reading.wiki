@@ -1,4 +1,4 @@
-### Group Policy
+# Group Policy
 
 
 Today's reading discussed Group Policy or (GPO) and how it can be factor in security.  GPO is software created by 

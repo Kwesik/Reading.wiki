@@ -1,5 +1,5 @@
-Kwesi Keller
-9/2/2021
+### Group Policy
+
 
 Today's reading discussed Group Policy or (GPO) and how it can be factor in security.  GPO is software created by 
 Microsoft to help companies maintain a healthy working environment by created a central hub for any updates a company wants to push out.

@@ -1,0 +1,3 @@
+# Patch Management
+
+Patch management is a way for an System Administrator to control the ability to protect systems from treats.  Through patch management the system admin has the ability to look up new patches that may come done from Microsoft or other hardware and software manufactures. Typically the day that these patches come out are on Tuesday now know as Patch Tuesday. Now though it is call patch Tuesday these patches can be release at any time a vulnerability is discovered by a company.
